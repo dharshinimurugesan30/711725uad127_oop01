@@ -1,5 +1,5 @@
-from book import Book
 
+from book import Book
 
 class EBook(Book):
 
@@ -19,3 +19,5 @@ class EBook(Book):
     def loan_days(self):
         return 7
 
+    def __repr__(self):
+        return f"EBook({self.title!r}, {self.author!r}, {self.size_mb})"

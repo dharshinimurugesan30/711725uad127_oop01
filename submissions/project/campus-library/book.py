@@ -1,5 +1,5 @@
-from item import Item
 
+from item import Item
 
 class Book(Item):
 
@@ -30,3 +30,6 @@ class Book(Item):
     def from_line(cls, line):
         title, author, copies = line.split(";")
         return cls(title, author, int(copies))
+
+    def __repr__(self):
+        return f"Book({self.title!r}, {self.author!r}, {self._copies})"
