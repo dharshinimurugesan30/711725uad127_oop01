@@ -1,5 +1,5 @@
-
 class Member:
+
     def __init__(self, name, max_books=3):
         self.name = name
         self.max_books = max_books
